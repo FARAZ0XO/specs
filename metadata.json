@@ -1,0 +1,8 @@
+{
+  "name": "Specs Studio",
+  "description": "Minimalist optical boutique and eyewear storefront in D.H.A Phase 6 Karachi with style and material filtering, customer reviews, and real-time order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

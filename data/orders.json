@@ -1,0 +1,232 @@
+[
+  {
+    "orderCode": "SS-1044",
+    "customerName": "Sara Malik",
+    "phone": "0332 8454333",
+    "city": "Karachi",
+    "address": "37-C Shahbaz Commercial, DHA Phase 6, Karachi",
+    "deliveryMode": "courier",
+    "paymentMethod": "cod",
+    "items": [
+      {
+        "name": "Clifton P3 Round",
+        "sku": "SS-OP-101",
+        "colorwayName": "Crystal Tortoise",
+        "lensLabel": "1.61 Single Vision Anti-Glare",
+        "quantity": 1,
+        "unitPrice": 18000
+      }
+    ],
+    "subtotal": 18000,
+    "shippingFee": 0,
+    "total": 18000,
+    "stage": "crafting",
+    "estimatedArrival": "Tomorrow, 2:00 PM – 6:00 PM",
+    "createdAt": "2026-11-30T10:04:24.121Z",
+    "updatedAt": "2026-11-30T10:04:29.623Z",
+    "events": [
+      {
+        "stage": "confirmed",
+        "title": "Order Confirmed",
+        "detail": "Order confirmed for Karachi dispatch from Specs Studio DHA Phase 6.",
+        "timestamp": "2026-11-30T10:04:24.121Z"
+      },
+      {
+        "stage": "crafting",
+        "title": "Lens Crafting & Edging",
+        "detail": "Assigned to DHA Phase 6 optical bench for frame alignment and lens calibration.",
+        "timestamp": "2026-11-30T10:04:29.623Z"
+      }
+    ]
+  },
+  {
+    "orderCode": "SS-1043",
+    "customerName": "Zainab Tariq",
+    "phone": "0332 8454333",
+    "city": "Karachi",
+    "address": "House 18, Street 4, DHA Phase 6, Karachi",
+    "deliveryMode": "courier",
+    "paymentMethod": "cod",
+    "items": [
+      {
+        "name": "Clifton P3 Round",
+        "sku": "SS-OP-101",
+        "colorwayName": "Crystal Tortoise",
+        "lensLabel": "1.61 Single Vision Anti-Glare",
+        "quantity": 1,
+        "unitPrice": 18000
+      }
+    ],
+    "subtotal": 18000,
+    "shippingFee": 0,
+    "total": 18000,
+    "stage": "crafting",
+    "estimatedArrival": "Tomorrow, 2:00 PM – 6:00 PM",
+    "createdAt": "2026-11-30T10:03:22.403Z",
+    "updatedAt": "2026-11-30T10:03:27.905Z",
+    "events": [
+      {
+        "stage": "confirmed",
+        "title": "Order Confirmed",
+        "detail": "Order confirmed for Karachi dispatch from Specs Studio DHA Phase 6.",
+        "timestamp": "2026-11-30T10:03:22.403Z"
+      },
+      {
+        "stage": "crafting",
+        "title": "Lens Crafting & Edging",
+        "detail": "Assigned to DHA Phase 6 optical bench for frame alignment and lens calibration.",
+        "timestamp": "2026-11-30T10:03:27.905Z"
+      }
+    ]
+  },
+  {
+    "orderCode": "SS-1042",
+    "customerName": "Amina Farooq",
+    "phone": "0332 8454333",
+    "city": "Karachi",
+    "address": "24-B Khayaban-e-Ittehad, DHA Phase 6, Karachi",
+    "deliveryMode": "courier",
+    "paymentMethod": "cod",
+    "items": [
+      {
+        "name": "Zamzama Feather Square",
+        "sku": "SS-TI-204",
+        "colorwayName": "Brushed Gunmetal",
+        "lensLabel": "Blue-Light Screen Shield",
+        "quantity": 1,
+        "unitPrice": 24600
+      }
+    ],
+    "subtotal": 24600,
+    "shippingFee": 0,
+    "total": 24600,
+    "stage": "crafting",
+    "estimatedArrival": "Tomorrow, 3:00 PM – 6:00 PM",
+    "createdAt": "2026-11-30T07:42:23.255Z",
+    "updatedAt": "2026-11-30T09:37:23.255Z",
+    "events": [
+      {
+        "stage": "confirmed",
+        "title": "Order Confirmed",
+        "detail": "Received at Specs Studio DHA Phase 6.",
+        "timestamp": "2026-11-30T07:42:23.255Z"
+      },
+      {
+        "stage": "crafting",
+        "title": "Lens Crafting & Edging",
+        "detail": "420nm blue-light lenses mounted to Zamzama Feather Square frame.",
+        "timestamp": "2026-11-30T09:37:23.255Z"
+      }
+    ]
+  },
+  {
+    "orderCode": "SS-1041",
+    "customerName": "Bilal Mansoor",
+    "phone": "0300 2149876",
+    "city": "Karachi",
+    "address": "Studio Pickup — Shop #3, 37-C Shahbaz Commercial, DHA Phase 6",
+    "deliveryMode": "studio_pickup",
+    "paymentMethod": "studio_pay",
+    "items": [
+      {
+        "name": "Clifton P3 Round",
+        "sku": "SS-OP-101",
+        "colorwayName": "Crystal Tortoise",
+        "lensLabel": "1.61 Single Vision Anti-Glare",
+        "quantity": 1,
+        "unitPrice": 18000
+      }
+    ],
+    "subtotal": 18000,
+    "shippingFee": 0,
+    "total": 18000,
+    "stage": "out_for_delivery",
+    "estimatedArrival": "Ready today until 10:00 PM",
+    "createdAt": "2026-11-30T03:42:23.255Z",
+    "updatedAt": "2026-11-30T09:50:23.255Z",
+    "events": [
+      {
+        "stage": "confirmed",
+        "title": "Order Confirmed",
+        "detail": "Order verified by Shahbaz Commercial opticians.",
+        "timestamp": "2026-11-30T03:42:23.255Z"
+      },
+      {
+        "stage": "crafting",
+        "title": "Lens Crafting & Edging",
+        "detail": "1.61 anti-glare prescription cut and beveled.",
+        "timestamp": "2026-11-30T06:32:23.255Z"
+      },
+      {
+        "stage": "quality_check",
+        "title": "Optician Quality Check",
+        "detail": "Pupillary alignment and hinge balance passed.",
+        "timestamp": "2026-11-30T08:47:23.255Z"
+      },
+      {
+        "stage": "out_for_delivery",
+        "title": "Ready for Studio Pickup",
+        "detail": "Waiting at Shop #3 37-C Shahbaz Commercial Area, DHA Phase 6.",
+        "timestamp": "2026-11-30T09:50:23.255Z"
+      }
+    ]
+  },
+  {
+    "orderCode": "SS-1040",
+    "customerName": "Sana Raza",
+    "phone": "0321 9012345",
+    "city": "Lahore",
+    "address": "112-Y Block, DHA Phase 3, Lahore",
+    "deliveryMode": "courier",
+    "paymentMethod": "card_on_delivery",
+    "items": [
+      {
+        "name": "Shahbaz Horizon Aviator",
+        "sku": "SS-SN-308",
+        "colorwayName": "Brushed Gold",
+        "lensLabel": "Polarized UV400 Sun Tint",
+        "quantity": 1,
+        "unitPrice": 21700
+      }
+    ],
+    "subtotal": 21700,
+    "shippingFee": 0,
+    "total": 21700,
+    "stage": "delivered",
+    "estimatedArrival": "Delivered",
+    "createdAt": "2026-11-28T10:02:23.255Z",
+    "updatedAt": "2026-11-30T04:42:23.255Z",
+    "events": [
+      {
+        "stage": "confirmed",
+        "title": "Order Confirmed",
+        "detail": "Order confirmed for insured nationwide dispatch.",
+        "timestamp": "2026-11-28T10:02:23.255Z"
+      },
+      {
+        "stage": "crafting",
+        "title": "Lens Crafting & Edging",
+        "detail": "Polarized UV400 tint fitted and sealed.",
+        "timestamp": "2026-11-28T18:02:23.255Z"
+      },
+      {
+        "stage": "quality_check",
+        "title": "Optician Quality Check",
+        "detail": "Final polarization and frame symmetry check complete.",
+        "timestamp": "2026-11-29T04:02:23.255Z"
+      },
+      {
+        "stage": "out_for_delivery",
+        "title": "Out for Delivery",
+        "detail": "Dispatched via express air courier from Karachi.",
+        "timestamp": "2026-11-29T19:02:23.255Z"
+      },
+      {
+        "stage": "delivered",
+        "title": "Delivered",
+        "detail": "Signed by recipient in Lahore.",
+        "timestamp": "2026-11-30T04:42:23.255Z"
+      }
+    ]
+  }
+]
